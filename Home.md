@@ -1,2 +1,7 @@
-Završni rad 2024/2025
+### Završni rad 2024/2025
 
+**Naslov teme HR**: Određivanje statičkog polufizikalnog modela snage ventilokonvektora strojnim učenjem
+
+**Naslov teme EN**: Determining a static grey-box model of fan coil power based on machine learning 
+
+**Opis teme**: Poznavanje ponašanja elemenata za grijanje/hlađenje u zgradi polazna je točka za napredno gospodarenje energijom u njoj. Na raspolaganju je skup podataka sa zonskih kontrolera pametne zgrade te kalorimetarska mjerenja toplinske snage koju se troši u određenoj grupi zona. Potrebno je razviti postupak strojnog učenja statičkog polufizikalnog (engl. grey-box) modela snage ventilokonvektora koji se u zgradi koriste kao elementi za grijanje i hlađenje. U polufizikalnome modelu pretpostavlja se linearna veza između polazne mjerene temperature medija za grijanje, mjerene temperature prostorije i snage koju se prenosi na zrak prostorije iz ventilokonvektora, posebno za svaku od brzina ventilatora ventilokonvektora. Poznat je podatak koliko se ventilokonvektora nalazi u pojedinoj zoni i kojeg su tipa. Potrebno je usporediti rezultate određivanja modela individualnih skupina ventilokonvektora za pojedine zone s rezultatima određivanja jedinstvenog modela ventilokonvektora za sve instance ventilokonvektora jednakog tipa. 
