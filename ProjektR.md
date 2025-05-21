@@ -1,4 +1,4 @@
-## **KORACI**
+## **Koraci**
 
 * Analiza podataka
 > Analizirati i objasniti dobivene podatke
